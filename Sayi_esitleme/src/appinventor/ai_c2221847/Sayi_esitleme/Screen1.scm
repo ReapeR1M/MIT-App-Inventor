@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AlignVertical":"2","AppName":"Sayi_esitleme","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"TextBox1","$Type":"TextBox","$Version":"14","Uuid":"1733008536"},{"$Name":"TextBox2","$Type":"TextBox","$Version":"14","Uuid":"423593987"},{"$Name":"Button1","$Type":"Button","$Version":"7","Text":"Topla","Uuid":"-1085856573"},{"$Name":"TextToSpeech1","$Type":"TextToSpeech","$Version":"6","Uuid":"-1111758123"}]}}
+|#
