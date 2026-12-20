@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AppName":"Fotograf","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"ButtonFotografCek","$Type":"Button","$Version":"7","Text":"Fotograf \u00c7ek","Uuid":"975648093"},{"$Name":"Image1","$Type":"Image","$Version":"6","Uuid":"1413657097"},{"$Name":"TextBox1","$Type":"TextBox","$Version":"14","Uuid":"388566424"},{"$Name":"HorizontalArrangement1","$Type":"HorizontalArrangement","$Version":"4","Uuid":"-542222263","$Components":[{"$Name":"ButtonKaydet","$Type":"Button","$Version":"7","Text":"Kaydet","Uuid":"1727958258"},{"$Name":"ButtonGetir","$Type":"Button","$Version":"7","Text":"Getir","Uuid":"-1210191860"}]},{"$Name":"Camera1","$Type":"Camera","$Version":"3","Uuid":"1421913704"},{"$Name":"File1","$Type":"File","$Version":"4","Uuid":"-744028258"}]}}
+|#

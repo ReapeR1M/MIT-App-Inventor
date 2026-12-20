@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AppName":"Arrow_Game","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"Canvas1_1","$Type":"Canvas","$Version":"15","Height":"400","Width":"300","Uuid":"1411165847","$Components":[{"$Name":"ImageSprite1_1","$Type":"ImageSprite","$Version":"10","Height":"65","Width":"35","Picture":"ok2Asagi.png","Uuid":"477378230","X":"125","Y":"14"}]},{"$Name":"HorizontalArrangement1_1","$Type":"HorizontalArrangement","$Version":"4","Uuid":"-916593205","$Components":[{"$Name":"Label1_1","$Type":"Label","$Version":"5","Uuid":"1586470644"},{"$Name":"Label2_1","$Type":"Label","$Version":"5","Text":"Level : 1","Uuid":"494283524"}]},{"$Name":"Notifier1_1","$Type":"Notifier","$Version":"6","Uuid":"-2085948063"},{"$Name":"Clock1_1","$Type":"Clock","$Version":"4","Uuid":"723315421"}]}}
+|#

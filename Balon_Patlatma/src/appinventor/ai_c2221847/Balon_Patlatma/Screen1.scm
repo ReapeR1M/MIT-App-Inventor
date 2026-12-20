@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AppName":"Balon_Patlatma","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"VerticalArrangement1","$Type":"VerticalArrangement","$Version":"4","Height":"400","Width":"-2","Uuid":"940699777","$Components":[{"$Name":"Canvas1","$Type":"Canvas","$Version":"15","Height":"-2","Width":"-2","Uuid":"1199263444","$Components":[{"$Name":"ImageSprite1","$Type":"ImageSprite","$Version":"10","Height":"100","Width":"100","Picture":"baloon.png","Uuid":"-1352997839","X":"109","Y":"112"}]}]},{"$Name":"Slider1","$Type":"Slider","$Version":"3","Width":"-2","Uuid":"1964242572"},{"$Name":"Switch1","$Type":"Switch","$Version":"1","Text":"Rengi Turkuaz Yap","Uuid":"1518101226"},{"$Name":"Clock1","$Type":"Clock","$Version":"4","TimerInterval":"600","Uuid":"-1550948908"}]}}
+|#

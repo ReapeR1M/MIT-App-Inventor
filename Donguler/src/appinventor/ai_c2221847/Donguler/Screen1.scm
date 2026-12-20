@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AppName":"Donguler","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"VerticalArrangement1","$Type":"VerticalArrangement","$Version":"4","AlignHorizontal":"3","Uuid":"1329034217","$Components":[{"$Name":"TextBox1","$Type":"TextBox","$Version":"14","BackgroundColor":"&HFFCCCCCC","Uuid":"752634603"},{"$Name":"TextBox2","$Type":"TextBox","$Version":"14","BackgroundColor":"&HFFFF0000","MultiLine":"True","Uuid":"-1610685048"},{"$Name":"Button1","$Type":"Button","$Version":"7","Text":"Join","Uuid":"210595309"}]}]}}
+|#

@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AlignVertical":"2","AppName":"Universite_Ad","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"\u00dcniversite_\u0130\u015flemleri","$Type":"Label","$Version":"5","Text":"\u00dcniversite \u0130\u015flemleri","Uuid":"1676684548"},{"$Name":"\u00dcniversite_Ad\u0131","$Type":"Label","$Version":"5","Text":"\u00dcniversite Ad\u0131","Uuid":"-1801768491"},{"$Name":"TextBox1","$Type":"TextBox","$Version":"14","Uuid":"1612918144"},{"$Name":"Button_G\u00f6ster","$Type":"Button","$Version":"7","Text":"G\u00f6ster","Uuid":"2038190735"},{"$Name":"TextToSpeech1","$Type":"TextToSpeech","$Version":"6","Uuid":"-459016868"}]}}
+|#

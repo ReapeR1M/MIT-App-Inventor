@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AppName":"kullanmadigimiz_seyler","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"Map1","$Type":"Map","$Version":"7","CenterFromString":"43.83452678223684, -72.42187500000001","Height":"200","Width":"315","Uuid":"-92019941","ZoomLevel":"3","$Components":[{"$Name":"Marker1","$Type":"Marker","$Version":"4","Latitude":"38.548165423046584","Longitude":"35.15625000000001","Uuid":"1481841720"}]},{"$Name":"Chart1","$Type":"Chart","$Version":"4","Uuid":"48386485","$Components":[{"$Name":"Trendline1","$Type":"Trendline","$Version":"1","Uuid":"-376156043"},{"$Name":"ChartData2D1","$Type":"ChartData2D","$Version":"2","Uuid":"-328015560"}]},{"$Name":"Navigation1","$Type":"Navigation","$Version":"2","Uuid":"-7422344"},{"$Name":"BarcodeScanner1","$Type":"BarcodeScanner","$Version":"2","Uuid":"1968569068"}]}}
+|#

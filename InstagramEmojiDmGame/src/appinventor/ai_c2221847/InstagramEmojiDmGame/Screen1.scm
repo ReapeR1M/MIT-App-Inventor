@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AppName":"InstagramEmojiDmGame","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"Canvas1","$Type":"Canvas","$Version":"15","Height":"-2","Width":"-2","Uuid":"362292319","$Components":[{"$Name":"ImageSprite1","$Type":"ImageSprite","$Version":"10","Height":"30","Width":"30","Picture":"Sad-Emoji-PNG-1-Photoroom.png","Uuid":"711441054","X":"138","Y":"192"},{"$Name":"ImageSprite2","$Type":"ImageSprite","$Version":"10","Height":"50","Width":"125","Picture":"2.png","Uuid":"997952930","X":"92","Y":"460"}]},{"$Name":"Label1","$Type":"Label","$Version":"5","Text":"Text for Label1","Uuid":"-499019883"},{"$Name":"Clock1","$Type":"Clock","$Version":"4","Uuid":"-1853991728"}]}}
+|#

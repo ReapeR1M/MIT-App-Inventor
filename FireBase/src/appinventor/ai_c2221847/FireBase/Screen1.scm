@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AppName":"FireBase","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"FirebaseDB1","$Type":"FirebaseDB","$Version":"3","FirebaseToken":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkIjp7InVpZCI6IjQwY2QxODBiLWRlMjYtNGU2YS05NDY2LTI1NjM2NGQwZjZmOCIsInByb2plY3QiOiJGaXJlQmFzZSIsImRldmVsb3BlciI6ImMyMjIxODQ3QGdtYWlsOmNvbSJ9LCJ2IjowLCJleHAiOjE2NzI4MTE2MzM5LCJpYXQiOjE3NzAxMTYzMzl9.ekXHZRWEjNharUaHev1naPreS93-Lo3IS5Ch8x2x5rw","FirebaseURL":"https:\/\/console.firebase.google.com\/project\/proje-b0763\/database\/proje-b0763-default-rtdb\/data\/~2F","ProjectBucket":"FireBase","Uuid":"-996281714"}]}}
+|#

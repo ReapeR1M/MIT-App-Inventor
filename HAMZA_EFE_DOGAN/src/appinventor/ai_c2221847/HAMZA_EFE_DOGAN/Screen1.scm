@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AppName":"HAMZA_EFE_DOGAN","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"TextBox1","$Type":"TextBox","$Version":"14","Uuid":"-1474117311"},{"$Name":"TextBox2","$Type":"TextBox","$Version":"14","Uuid":"1027347966"},{"$Name":"Label1","$Type":"Label","$Version":"5","Text":"Say\u0131","Uuid":"-2008532947"},{"$Name":"Button1","$Type":"Button","$Version":"7","Text":"Hesapla","Uuid":"957341367"},{"$Name":"TextBox3","$Type":"TextBox","$Version":"14","Uuid":"1754848695"},{"$Name":"Label2","$Type":"Label","$Version":"5","Text":"\u00d6\u011frenci Durumu","Uuid":"-1397289474"},{"$Name":"Button2","$Type":"Button","$Version":"7","Text":"Hesapla","Uuid":"-1705505354"}]}}
+|#
