@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"31","ActionBar":"True","AppName":"Zar","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"Image1","$Type":"Image","$Version":"6","Picture":"6.png","Uuid":"718373474"},{"$Name":"Label1","$Type":"Label","$Version":"5","FontSize":"50","Height":"-2","Width":"-2","Text":"Text for Label1","TextAlignment":"1","Uuid":"1600260500"},{"$Name":"TextToSpeech1","$Type":"TextToSpeech","$Version":"6","Uuid":"-148574190"},{"$Name":"AccelerometerSensor1","$Type":"AccelerometerSensor","$Version":"5","Uuid":"1527310529"}]}}
+|#
